@@ -1,0 +1,19 @@
+API Name: Simple Todo API
+Base URL: https://api.simpletodo.example.com/v1
+
+Endpoints:
+1. Get all tasks
+   - Method: GET
+   - Path: /tasks
+   - Returns: List of tasks
+
+2. Create a task
+   - Method: POST
+   - Path: /tasks
+   - Body: {"title": "string", "completed": "boolean"}
+   - Returns: Created task
+
+3. Get a specific task
+   - Method: GET
+   - Path: /tasks/{task_id}
+   - Returns: A single task object
